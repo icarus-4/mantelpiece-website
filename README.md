@@ -8,7 +8,9 @@ The website for **Mantelpiece: Old Photo Scanner**, an iPhone and iPad app that 
 
 Plain HTML and CSS, served by GitHub Pages. The `CNAME` file sets the custom domain; `.nojekyll` serves files as they are. The prints in `prints/` are the app's own made-up sample art, not anyone's photos.
 
-## When the app is live
+## The App Store link
 
-1. Replace the "Coming soon to the App Store" pill in `index.html` with a link: `<a class="get" href="https://apps.apple.com/app/idAPP_ID">Download on the App Store</a>`.
-2. Add Safari's Smart App Banner to the home, support and privacy pages: `<meta name="apple-itunes-app" content="app-id=APP_ID">`.
+Mantelpiece is live in the App Store since 25 December 2026: https://apps.apple.com/app/id6851352995
+
+- The home page's button goes there.
+- The home, support and privacy pages carry Safari's Smart App Banner (`apple-itunes-app`), so visitors on an iPhone or iPad see the app at the top of the page.
